@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/difflrn/Leetcode-DSA/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/difflrn/Leetcode-DSA/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/difflrn/Leetcode-DSA/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/difflrn/Leetcode-DSA/tree/master/0042-trapping-rain-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/difflrn/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/difflrn/Leetcode-DSA/tree/master/0198-house-robber) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/difflrn/Leetcode-DSA/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/difflrn/Leetcode-DSA/tree/master/0016-3sum-closest) |
 | [0229-majority-element-ii](https://github.com/difflrn/Leetcode-DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/difflrn/Leetcode-DSA/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/difflrn/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/difflrn/Leetcode-DSA/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/difflrn/Leetcode-DSA/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/difflrn/Leetcode-DSA/tree/master/0042-trapping-rain-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/difflrn/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Stack
