@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/difflrn/Leetcode-DSA/tree/master/0641-design-circular-deque) |
 | [0724-find-pivot-index](https://github.com/difflrn/Leetcode-DSA/tree/master/0724-find-pivot-index) |
 | [0746-min-cost-climbing-stairs](https://github.com/difflrn/Leetcode-DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [0766-toeplitz-matrix](https://github.com/difflrn/Leetcode-DSA/tree/master/0766-toeplitz-matrix) |
 | [0976-largest-perimeter-triangle](https://github.com/difflrn/Leetcode-DSA/tree/master/0976-largest-perimeter-triangle) |
 | [1202-smallest-string-with-swaps](https://github.com/difflrn/Leetcode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/difflrn/Leetcode-DSA/tree/master/1207-unique-number-of-occurrences) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/difflrn/Leetcode-DSA/tree/master/0498-diagonal-traverse) |
+| [0766-toeplitz-matrix](https://github.com/difflrn/Leetcode-DSA/tree/master/0766-toeplitz-matrix) |
 | [1254-number-of-closed-islands](https://github.com/difflrn/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/difflrn/Leetcode-DSA/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/difflrn/Leetcode-DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
