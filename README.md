@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/difflrn/Leetcode-DSA/tree/master/0641-design-circular-deque) |
 | [0724-find-pivot-index](https://github.com/difflrn/Leetcode-DSA/tree/master/0724-find-pivot-index) |
 | [0746-min-cost-climbing-stairs](https://github.com/difflrn/Leetcode-DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [0976-largest-perimeter-triangle](https://github.com/difflrn/Leetcode-DSA/tree/master/0976-largest-perimeter-triangle) |
 | [1202-smallest-string-with-swaps](https://github.com/difflrn/Leetcode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/difflrn/Leetcode-DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1254-number-of-closed-islands](https://github.com/difflrn/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/difflrn/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/difflrn/Leetcode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/difflrn/Leetcode-DSA/tree/master/0506-relative-ranks) |
+| [0976-largest-perimeter-triangle](https://github.com/difflrn/Leetcode-DSA/tree/master/0976-largest-perimeter-triangle) |
 | [1202-smallest-string-with-swaps](https://github.com/difflrn/Leetcode-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/difflrn/Leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/difflrn/Leetcode-DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/difflrn/Leetcode-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/difflrn/Leetcode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/difflrn/Leetcode-DSA/tree/master/0509-fibonacci-number) |
+| [0976-largest-perimeter-triangle](https://github.com/difflrn/Leetcode-DSA/tree/master/0976-largest-perimeter-triangle) |
 | [1201-ugly-number-iii](https://github.com/difflrn/Leetcode-DSA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/difflrn/Leetcode-DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/difflrn/Leetcode-DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -339,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0976-largest-perimeter-triangle](https://github.com/difflrn/Leetcode-DSA/tree/master/0976-largest-perimeter-triangle) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/difflrn/Leetcode-DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/difflrn/Leetcode-DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/difflrn/Leetcode-DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -381,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/difflrn/Leetcode-DSA/tree/master/0075-sort-colors) |
+| [0976-largest-perimeter-triangle](https://github.com/difflrn/Leetcode-DSA/tree/master/0976-largest-perimeter-triangle) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -401,4 +406,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/difflrn/Leetcode-DSA/tree/master/1201-ugly-number-iii) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/difflrn/Leetcode-DSA/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
